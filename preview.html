@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Demo</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script>
+    $(function () {
+      $('header').after(`
+        <div style="background:#dc2626;color:#fff;padding:16px;text-align:center;font:500 16px system-ui;">
+          Червоний блок під хедером
+        </div>
+      `);
+    });
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, sans-serif;
+            background: #f5f5f5;
+        }
+
+        header {
+            background: #111827;
+            color: white;
+            padding: 24px;
+            text-align: center;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .hero {
+            background: white;
+            border-radius: 12px;
+            padding: 60px;
+            text-align: center;
+            box-shadow: 0 8px 24px rgba(0,0,0,.08);
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: #555;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>Мій Header</h2>
+</header>
+
+<main>
+    <section class="hero">
+        <h1>Простий лендінг</h1>
+        <p>
+            Це приклад сторінки. Червоний блок вище був доданий
+            автоматично за допомогою jQuery через
+            <code>$('header').after(...)</code>.
+        </p>
+    </section>
+</main>
+
+</body>
+</html>
